@@ -6,7 +6,7 @@
 
 ### 政府相互運用性フレームワーク
 
-##　OSS活動
+## OSS活動
 
 https://github.com/miurahr をご参照ください。
 
