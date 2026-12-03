@@ -8,7 +8,7 @@
 
 ##　OSS活動
 
-@miurahr をご参照ください。
+https://github.com/miurahr をご参照ください。
 
 ## SNS
 
